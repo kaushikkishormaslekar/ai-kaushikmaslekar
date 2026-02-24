@@ -1,8 +1,3 @@
-Perfect. You want **elite, research-oriented, architect-level tone** — calm, technical, no hype.
-
-Here’s your upgraded **README.md** 👇
-
----
 
 # Kaushik Maslekar
 
